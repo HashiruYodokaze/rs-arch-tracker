@@ -28,9 +28,12 @@ Current features
 ### Installing
 External dependencies (if there ever are any) are managed with [uv](https://docs.astral.sh/uv/).
 
+To avoid overwriting user databases, the `rs_arch_tmpl.db` database file needs copied to `rs_arch.db`. This will be added as an automatable feature in the future.
+
 ```
 git clone https://github.com/HashiruYodokaze/rs-arch-tracker.git
 cd rs-arch-tracker
+cp rs_arch_tmpl.db rs_arch.db
 uv sync
 ```
 
